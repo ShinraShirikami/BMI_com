@@ -1,0 +1,15 @@
+class questions:
+    def loadQuestions():
+        print("1. Does smoking impact obesity?")
+        print("2. Does family history impact obesity?")
+        print("3.Does alcohol consumption impact obesity?")
+        print("4. Does monitoring caloric intake lead to lower obesity levels?")
+        print("5. Does BMI impact obesity?")
+        print("6. Does being in a specific age group increase the likelihood of obesity?")
+        print("7. Does TUE impact obesity levels?")
+        print("8. Does TUE differ by age?")
+        print("9. Does snacking frequency impact obesity?")
+        print("10. Does physical activity impact obesity?")
+        print("11. Does transportation method affect people's weight?")
+        print("12. Does daily meals quantity impact on people's weight?")
+        print("Q. Quit")
